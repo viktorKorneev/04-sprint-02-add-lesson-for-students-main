@@ -8,7 +8,7 @@ type DeckProps = {
   deck: Deck
 }
 
-const TEST_ACC_NAME = '!!!'
+const TEST_ACC_NAME = 'Nik-Kik-Shpink'
 
 export const DeckItem = ({ deck }: DeckProps) => {
   const [isLoading, setIsLoading] = useState(false)
